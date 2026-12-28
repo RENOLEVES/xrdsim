@@ -1,0 +1,4 @@
+% Cu with primary beam monochromator
+ILAM=2
+0.848 6.49099  0.00092 % CuKa1 (1)
+0.152 6.48905  0.00126 % CuKa1 (2)

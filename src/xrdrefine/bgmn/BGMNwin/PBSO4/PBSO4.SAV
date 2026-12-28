@@ -1,0 +1,27 @@
+% Geometry function
+VERZERR=ringverz.geq
+% Mesuring values in APX format
+VAL[1]=pbso4.val
+% Polarisation factor for sec. graphite monochromator
+pi=2*acos(0)
+POL=sqr(cos(26.6*pi/180))
+% Starting structure
+STRUC[1]=pbso4.str
+% Resulting structure
+STRUCOUT[1]=pbso4.sto
+% RasMol output
+PDBOUT[1]=pbso4.pdb
+% Shelx output for PowderCell
+RESOUT[1]=pbso4.res
+% Peak list
+OUTPUT=pbso4.par
+% Result listing
+LIST=pbso4.lst
+% Protocol output after every iteration step
+PROTOKOLL=Y
+% Zero point with starting value and limits
+PARAM[1]=EPS1=2.88724209182800E-003_-0.005^0.005
+% Sample displacement with starting value
+PARAM[2]=EPS2=-2.70422552073637E-003_-0.005^0.005
+EPS1==2.8872420918280000E-003
+EPS2==-2.7042255207363740E-003

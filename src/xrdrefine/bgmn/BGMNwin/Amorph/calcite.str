@@ -1,0 +1,8 @@
+PHASE=Calcite SpacegroupNo=167 //
+Group=Carbonates Formula=Ca_C_O3 ICDD=50586 Reference=100676 //
+PARAM=A=0.499_0.495^0.5 PARAM=C=1.7061_1.69^1.71 //
+PARAM=B1=0_0^0.007 GOAL=GrainSize(1,0,0) RP=3 //
+GEWICHT=SPHAR4 GOAL:Calcite=GEWICHT*ifthenelse(ifdef(d),exp(my*d*3/4),1)
+E=(CA+2(1))  Wyckoff=b x=0 y=0 z=0 TDS=0.0095
+E=(C(1))  Wyckoff=a x=0 y=0 z=0 TDS=0.01
+E=(O(1))  Wyckoff=e x=0.257 y=0 z=0 TDS=0.012

@@ -1,0 +1,13 @@
+Last comments for BGMN DOS-Version
+**********************************
+
+BGMN needs high computional power, therefore I recommend a fast Pentium 
+processor.
+
+On all non-UNIX systems there is a general problem using GNUPLOT: After calling
+this programs it doesn't know the actual directory, from which is was called.
+Therefore the input data are written into the directory given by the
+EFLECH environment variable, and you must edit the *.plt files (input
+files for WGNUPLOT) and insert this directory, at first.
+
+J"org Bergmann, January 24 1998

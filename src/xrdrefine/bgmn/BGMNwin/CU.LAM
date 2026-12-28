@@ -1,0 +1,8 @@
+% Berger CuK1,2,3 + Kb XPERT BERN
+ILAM=6
+0.01586*ifthenelse(ifdef(alpha3ratio),(alpha3ratio)/0.01586,1)  6.51571  0.00783 % CaKa3
+0.56768*ifthenelse(ifdef(alpha2ratio),(1-alpha2ratio)/0.64369,1)  6.49099  0.00092 % CuKa1 (1)
+0.07601*ifthenelse(ifdef(alpha2ratio),(1-alpha2ratio)/0.64369,1)  6.48905  0.00126 % CuKa1 (2)
+0.25107*ifthenelse(ifdef(alpha2ratio),(alpha2ratio)/0.35631,1)  6.47496  0.00109 % CuKa2 (1)
+0.08688*ifthenelse(ifdef(alpha2ratio),(alpha2ratio)/0.35631,1)  6.47366  0.00130 % CuKa2 (2)
+0.00249*ifthenelse(ifdef(betaratio),(betaratio)/0.00249,1)  7.18206  0.00151 % CuKb

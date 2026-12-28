@@ -1,0 +1,7 @@
+// alpha-quartz -- authored test fixture (BGMN .str, nm units), not copied
+PHASE=Quartz SpacegroupNo=154 //
+PARAM=A=0.49134_0.489^0.493 PARAM=C=0.54052_0.538^0.542 GAMMA=120 //
+PARAM=B1=0_0 PARAM=k1=0_0^1 PARAM=k2=0_0 //
+PARAM=GEWICHT=0_0 GOAL:Quartz=GEWICHT
+E=SI+4 Wyckoff=a x=0.4697 y=0 z=0.6667 TDS=0.00507
+E=O-2 Wyckoff=c PARAM=x=0.4135_0.38^0.44 y=0.2669 z=0.7857 TDS=0.00507

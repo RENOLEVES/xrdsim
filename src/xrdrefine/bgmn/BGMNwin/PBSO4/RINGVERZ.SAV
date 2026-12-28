@@ -1,0 +1,45 @@
+% Titel of Calculation
+TITEL=PbSO4_Round_Robin
+% Name of 'Raytraced' Goniometer Function
+VERZERR=ringverz.ger
+% Name of Interpolated Goniometer Function
+GEQ=ringverz.geq
+% Helper Variables
+pi=2*acos(0)
+rh=100
+% Rowland Circle Radius
+R=173
+% Tube
+FocusH=8
+FocusW=0.04
+% Divergence Slit
+HSlitR=rh
+HSlitW=(R-rh)*1*pi/180
+% Primary Collimator
+PColl=0.5*4.45*pi/180
+% Sample
+SamplH=20
+SamplW=20
+% Secondary Collimator
+SColl=0.5*4.45*pi/180
+% Detector Slit
+DetH=15
+DetW=0.2
+% Secondary Monochromator
+MonR=R+51
+% 2Theta List for GEOMET
+zweiTheta[1]=10
+zweiTheta[2]=14
+zweiTheta[3]=20
+zweiTheta[4]=28
+zweiTheta[5]=40
+zweiTheta[6]=65
+zweiTheta[7]=90
+zweiTheta[8]=115
+zweiTheta[9]=135
+zweiTheta[10]=150
+zweiTheta[11]=160
+% Angle Range for MAKEGEQ
+WMIN=10
+WMAX=160
+WSTEP=2*sin(zweiTheta*pi/180)

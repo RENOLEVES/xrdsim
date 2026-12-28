@@ -1,0 +1,25 @@
+% degree of background polynomial
+RU=5
+WMIN=5
+d=1
+VERZERR=urdco15ph.geq
+VAL[1]=NontroniteGarfield.val
+STRUC[1]=nontronite15a.str
+STRUC[2]=goethite.str
+STRUC[3]=quartz.str
+denom=nontronite+goethite+quartz
+GOAL[1]=nontronite/denom=0.8151
+GOAL[2]=goethite/denom=0.1679
+GOAL[3]=quartz/denom=0.0170
+OUTPUT=NontroniteGarfield.par
+RESOUT[1]=nontronite.res
+PDBOUT[1]=nontronite.pdb
+PARAM[1]=EPS1=-0.002_-0.002^0.002
+PARAM[2]=EPS2=8.09608263452246E-004_-0.002^0.002
+pi=2*acos(0)
+POL=sqr(cos(31.0*pi/180))
+PROTOKOLL=Y
+DIAGRAMM=NontroniteGarfield.dia
+LIST=NontroniteGarfield.lst
+EPS1==-2.0000000000000000E-003
+EPS2==8.0960826345224570E-004

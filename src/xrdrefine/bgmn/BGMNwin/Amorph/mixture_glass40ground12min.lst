@@ -1,0 +1,129 @@
+Rietveld refinement to file(s) mixture_glass40ground12min.val
+BGMN version 4.0.15, 3751 measured points, 462 peaks, 95 parameters
+Tubetails were corrected within GEOMET
+Start: Sun Sep 21 20:56:54 2008; End: Sun Sep 21 20:57:50 2008
+49 iteration steps
+
+Rp=4.04%  Rpb=9.08%  R=4.59%  Rwp=4.85% Rexp=3.06%
+Durbin-Watson d=0.89
+1-rho=0.490%
+
+Global parameters and GOALs
+****************************
+gAdularia=0.0965+-0.0016
+gCalcite=0.10149+-0.00096
+gPlagioclaseAlbite=0.1018+-0.0018
+gQuartz=0.3066+-0.0016
+gAmorph=0.3937+-0.0033
+EPS1=-0.00146+-0.00037
+EPS2=0.00078+-0.00035
+
+Local parameters and GOALs for phase Adularia
+******************************************************
+SpacegroupNo=12
+HermannMauguin=C12/m1
+XrayDensity=2.564
+Rphase=5.33%
+UNIT=NM
+A=0.85679+-0.00012
+B=1.29884+-0.00016
+C=0.720988+-0.000091
+BETA=116.0277+-0.0050
+B1=0.00337+-0.00013
+GrainSize(1,0,0)=125.8+-4.9
+GEWICHT=SPHAR4, MeanValue(GEWICHT)=0.00196811
+Atomic positions for phase Adularia
+---------------------------------------------
+  4 g    0.0000  0.8553  0.0000     E=(O-1(1.0000))
+  4 i    0.3661  0.0000  0.7152     E=(O-1(1.0000))
+  8 j    0.8262  0.1449  0.2280     E=(O-1(1.0000))
+  8 j    0.0339  0.3117  0.2585     E=(O-1(1.0000))
+  8 j    0.1821  0.1257  0.4070     E=(O-1(1.0000))
+  8 j    0.0093  0.1842  0.2243     E=(AL+3(0.4000),SI+4(0.6000))
+  8 j    0.7078  0.1176  0.3445     E=(AL+3(0.1100),SI+4(0.8900))
+  4 i    0.7166  0.0000  0.8628     E=(K+1(1.0000))
+
+Local parameters and GOALs for phase Calcite
+******************************************************
+SpacegroupNo=167
+HermannMauguin=R-32/c
+XrayDensity=2.708
+Rphase=4.93%
+UNIT=NM
+A=0.499119+-0.000061
+C=1.70685+-0.00021
+B1=0.004790+-0.000074
+GrainSize(1,0,0)=88.6+-1.4
+GEWICHT=SPHAR4, MeanValue(GEWICHT)=0.00205346
+Atomic positions for phase Calcite
+---------------------------------------------
+  6 b    0.0000  0.0000  0.0000     E=(CA+2(1.0000))
+  6 a    0.0000  0.0000  0.2500     E=(C(1.0000))
+ 18 e    0.2570  0.0000  0.2500     E=(O(1.0000))
+
+Local parameters and GOALs for phase Plagioclase_Albite
+******************************************************
+SpacegroupNo=2
+HermannMauguin=C-1
+XrayDensity=2.613
+Rphase=4.54%
+UNIT=NM
+A=0.81471+-0.00012
+B=1.28003+-0.00017
+C=0.716248+-0.000092
+ALPHA=94.2553+-0.0084
+BETA=116.5720+-0.0045
+GAMMA=87.7649+-0.0072
+B1=0.00261+-0.00012
+GrainSize(1,0,0)=162.3+-7.3
+GEWICHT=SPHAR4, MeanValue(GEWICHT)=0.00208476
+Atomic positions for phase Plagioclase_Albite
+---------------------------------------------
+  4 i    0.2675  0.9802  0.1510     E=(NA+1(0.4500))
+  4 i    0.2653  0.0000  0.1385     E=(NA+1(0.5500))
+  4 i    0.0095  0.1680  0.2075     E=(SI+4(0.0900),AL+3(0.9100))
+  4 i    0.0053  0.8207  0.2380     E=(SI+4(0.9500),AL+3(0.0500))
+  4 i    0.6910  0.1100  0.3105     E=(SI+4(0.9100),AL+3(0.0900))
+  4 i    0.6797  0.8818  0.3595     E=(SI+4(0.9600),AL+3(0.0400))
+  4 i    0.0065  0.1283  0.9678     E=(O-2(1.0000))
+  4 i    0.5905  0.9962  0.2785     E=(O-2(1.0000))
+  4 i    0.8169  0.1070  0.1943     E=(O-2(1.0000))
+  4 i    0.8191  0.8525  0.2612     E=(O-2(1.0000))
+  4 i    0.0095  0.3011  0.2680     E=(O-2(1.0000))
+  4 i    0.0247  0.6936  0.2295     E=(O-2(1.0000))
+  4 i    0.2085  0.1087  0.3885     E=(O-2(1.0000))
+  4 i    0.1844  0.8674  0.4345     E=(O-2(1.0000))
+
+Local parameters and GOALs for phase Quartz
+******************************************************
+SpacegroupNo=154
+HermannMauguin=P3_221
+XrayDensity=2.644
+Rphase=4.66%
+UNIT=NM
+A=0.491636+-0.000059
+C=0.540776+-0.000064
+B1=0.001553+-0.000027
+GrainSize(1,0,0)=273.4+-4.7
+GEWICHT=SPHAR4, MeanValue(GEWICHT)=0.00627546
+Atomic positions for phase Quartz
+---------------------------------------------
+  3 a    0.4700  0.0000  0.6667     E=(SI+4(1.0000))
+  6 c    0.4150  0.2680  0.7860     E=(O-2(1.0000))
+
+Local parameters and GOALs for phase Zincite
+******************************************************
+SpacegroupNo=186
+HermannMauguin=P6_3mc
+XrayDensity=5.664
+Rphase=4.16%
+UNIT=NM
+A=0.325170+-0.000038
+C=0.520961+-0.000062
+B1=0.002044+-0.000025
+GrainSize(1,0,0)=207.7+-2.6
+GEWICHT=0.0022289+-0.0000066
+Atomic positions for phase Zincite
+---------------------------------------------
+  2 b    0.3333  0.6667  0.5000     E=(ZN+2(1.0000))
+  2 b    0.3333  0.6667  0.8801     E=(O-2(1.0000))

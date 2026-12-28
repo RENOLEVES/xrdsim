@@ -1,0 +1,23 @@
+% number of background parameters
+RU=5
+WMIN=5
+d=1
+VERZERR=urdco15ph.geq
+VAL[1]=Montmorillonite44long.val
+STRUC[1]=smectitedi2wfix1.str
+STRUC[2]=quartz.str
+denom=smectitedi2wfix+quartz
+GOAL[1]=smectitedi2wfix/denom=0.9938
+GOAL[2]=quartz/denom=0.0062
+OUTPUT=Montmorillonite44long.par
+RESOUT[1]=smectiteres.res
+PDBOUT[1]=smectitepdb.pdb
+PARAM[1]=EPS1=1.82442383045856E-003_-0.002^0.002
+PARAM[2]=EPS2=-0.002_-0.002^0.002
+pi=2*acos(0)
+POL=sqr(cos(31.0*pi/180))
+PROTOKOLL=Y
+DIAGRAMM=Montmorillonite44long.dia
+LIST=Montmorillonite44long.lst
+EPS1==1.8244238304585560E-003
+EPS2==-2.0000000000000000E-003

@@ -1,0 +1,32 @@
+% device function for XRD7
+VERZERR=rd7nf31.ger
+GEQ=rd7nf31.geq
+R=175
+% penetration depth
+D=0.13
+% normal focus tube
+FocusH=10
+FocusW=0.1
+HSlitR=R-113
+HSlitW=0.92
+VSlitR=R-72
+VSlitH=10
+DetH=15
+DetW=0.31
+MonR=R+50
+SamplD=25
+PColl=0.5/29
+SColl=0.5/20
+zweiTheta[1]=10
+zweiTheta[2]=16
+zweiTheta[3]=24
+zweiTheta[4]=34
+zweiTheta[5]=48
+zweiTheta[6]=60
+zweiTheta[7]=90
+zweiTheta[8]=120
+zweiTheta[9]=150
+WMIN=10
+WMAX=150
+pi=2*acos(0)
+WSTEP=3*sin(pi*zweiTheta/180)

@@ -1,0 +1,63 @@
+Rietveld refinement to file(s) olivinequartz.val
+BGMN version 4.0.15, 4251 measured points, 222 peaks, 47 parameters
+Tubetails were corrected within GEOMET
+Start: Sun Sep 21 21:02:08 2008; End: Sun Sep 21 21:02:20 2008
+16 iteration steps
+
+Rp=6.35%  Rpb=9.75%  R=7.72%  Rwp=7.87% Rexp=4.04%
+Durbin-Watson d=0.79
+1-rho=0.738%
+
+Global parameters and GOALs
+****************************
+forsterite/denom=0.5055+-0.0013
+quartz/denom=0.4945+-0.0013
+EPS1=-0.00008+-0.00022
+EPS2=-0.00014+-0.00021
+
+Local parameters and GOALs for phase FORSTERITE
+******************************************************
+SpacegroupNo=62
+HermannMauguin=P2_1/n2_1/m2_1/a
+XrayDensity=3.334
+Rphase=8.78%
+UNIT=NM
+A=1.023453+-0.000073
+B=0.599728+-0.000043
+C=0.476487+-0.000034
+B1=0.002098+-0.000048
+k2=0.000000067+-0.000000011
+GrainSize(1,1,1)=202.3+-4.6
+sqrt(k2)=0.000260+-0.000021
+GEWICHT=SPHAR4, MeanValue(GEWICHT)=0.0136681
+Atomic positions for phase FORSTERITE
+---------------------------------------------
+  4 a    0.0000  0.0000  0.0000     E=(MG+2(0.8907),FE+2(0.1093))
+p=0.1093+-0.0047
+
+  4 c    0.7779  0.2500  0.5100     E=(MG+2(0.9154),FE+2(0.0846))
+p=0.0846+-0.0041
+
+  4 c    0.5946  0.2500  0.0732     E=(SI+4(1.0000))
+  4 c    0.5914  0.2500  0.7343     E=(O-2(1.0000))
+  4 c    0.9477  0.2500  0.2801     E=(O-2(1.0000))
+  8 d    0.1632  0.0345  0.2791     E=(O-2(1.0000))
+
+Local parameters and GOALs for phase Quartz
+******************************************************
+SpacegroupNo=154
+HermannMauguin=P3_221
+XrayDensity=2.647
+Rphase=6.33%
+UNIT=NM
+A=0.491426+-0.000035
+C=0.540585+-0.000039
+B1=0.001819+-0.000036
+k2=0.0000000026+-0.0000000042
+GrainSize(1,0,1)=233.3+-4.6
+sqrt(k2)=0.000050+-0.000042
+GEWICHT=SPHAR4, MeanValue(GEWICHT)=0.0134482
+Atomic positions for phase Quartz
+---------------------------------------------
+  3 a    0.4700  0.0000  0.6667     E=(SI+4(1.0000))
+  6 c    0.4150  0.2680  0.7860     E=(O-2(1.0000))

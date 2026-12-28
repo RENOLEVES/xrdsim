@@ -1,0 +1,17 @@
+% cited from:
+%G. Hoelzer, M. Fritsch, M. Deutsch, J. Haertwig, and E. Foerster
+%Kalpha1,2 and Kbeta1,3 x-ray emission lines of the 3d transition metals
+%Phys. Rev. A 56 (1997) 4554-4568
+%
+ILAM=10
+0.579 6.491016 0.0009215 % Kalpha1_1
+0.080 6.489024 0.001354 % Kalpha1_2
+0.236 6.475011 0.001075 % Kalpha2_1
+0.105 6.473809 0.001440 % Kalpha2_2
+0.0090 6.520000 0.003440 % Bremsstr1 
+0.0140 6.511000 0.006540 % Bremsstr2
+0.0200 6.495000 0.012000 % Bremsstr3
+0.0150 6.475000 0.012000 % Bremsstr4
+0.0050 6.460000 0.006540 % Bremsstr5
+0.0030 6.450000 0.003440 % Bremsstr6
+

@@ -1,0 +1,51 @@
+% file containing the geometric functions, output of the Monte-Carlo simulation
+VERZERR=urdco15ph.ger
+% file containing the interpolated geometric functions, output of the interpolation by MAKEGEQ
+GEQ=urdco15ph.geq
+% file of the TubeTails measurement
+TubeTails=focphillff1.val
+% goniometer radius
+R=220
+% estimated penetration depth
+D=0.1
+% position (distance from goniometer axis) of the equatorial divergence slit, mm
+HSlitR=220-101
+% automatic divergence slit width, 15 mm irradiated length, distance from focus to slit is 101
+HSlitW=(2*101*15*sin(pi*zweiTheta/360))/(2*220+15*cos(pi*zweiTheta/360))
+% position (distance from goniometer axis) and width of an axial divergence slit, mm
+VSlitR=220-70
+VSlitH=15
+% beam length between sample and secondary graphite monochromator
+MonR=220+59
+% axial dimension of the monochromator crystal, mm
+MonH=15
+% axial dimension (length) and optical breadth (1/10 of the nominal) of the line focus, mm
+FocusH=12
+FocusW=0.04
+% width of the receiving slit, mm
+DetW=0.25
+% diameter of the sample holder, mm 
+SamplD=25
+% primary soller slits, distance/length (mm) or half the acceptance angle (radians)
+PColl=0.5/20
+% angular positions for the MonteCarlo simulation, 2theta
+zweiTheta[1]=5
+zweiTheta[2]=8
+zweiTheta[3]=13
+zweiTheta[4]=20
+zweiTheta[5]=30
+zweiTheta[6]=42
+zweiTheta[7]=56
+zweiTheta[8]=76
+zweiTheta[9]=90
+zweiTheta[10]=105
+zweiTheta[11]=120
+zweiTheta[12]=135
+zweiTheta[13]=150
+% angular range and step width for the interpolation of the geometric profiles
+WMIN=5
+WMAX=150
+pi=2*acos(0)
+WSTEP=3*sin(pi*zweiTheta/180)
+% switch for applying the intensity correction for beam overflow resp. ADS function
+GSUM=Y

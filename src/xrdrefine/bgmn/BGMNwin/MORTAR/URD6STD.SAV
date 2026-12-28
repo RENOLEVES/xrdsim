@@ -1,0 +1,31 @@
+% theor. Verzerrungsfkt. f. Messung am RD7
+VERZERR=urd6std.ger
+% mit MAKEGEQ interpolierte Verzerrungsfunktion
+GEQ=urd6std.geq
+R=200
+% Eindringtiefe f. Quarz
+D=0.13
+HSlitR=200-65
+HSlitW=0.5
+VSlitR=200-57
+VSlitW=10
+FocusH=10
+FocusW=0.1
+DetH=150
+DetW=0.25
+SamplD=25
+PColl=0.5/14
+SColl=0.5/14
+zweiTheta[1]=10
+zweiTheta[2]=16
+zweiTheta[3]=24
+zweiTheta[4]=34
+zweiTheta[5]=48
+zweiTheta[6]=60
+zweiTheta[7]=90
+zweiTheta[8]=120
+zweiTheta[9]=150
+WMIN=10
+WMAX=150
+pi=2*acos(0)
+WSTEP=3*sin(pi*zweiTheta/180)

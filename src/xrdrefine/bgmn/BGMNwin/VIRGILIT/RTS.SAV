@@ -1,0 +1,14 @@
+VERZERR=rd7nf31.geq
+VAL[1]=rts031.val
+% cut off the amorphous peak between 29 and 34 degree
+CUT[1]=29:34
+STRUC[1]=virgilit.str
+PARAM[1]=EPS1=-1.82579674116103E-004
+PARAM[2]=EPS2=1.43990249102107E-004
+pi=2*acos(0)
+POL=sqr(cos(26.6*pi/180))
+LIST=rts.lst
+OUPUT=rts.par
+PROTOKOLL=Y
+EPS1==-1.8257967411610260E-004
+EPS2==1.4399024910210680E-004

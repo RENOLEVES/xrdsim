@@ -1,0 +1,25 @@
+% instrumental function for URD6 (SEIFERT-FPM)
+VERZERR=urd6std.geq
+% measuring value file
+VAL[1]=klemdp1.val
+% minimum angle
+WMIN=10
+% without monochromator
+POL=1
+% structure files
+STRUC[1]=quarz.str
+STRUC[2]=calcit.str
+STRUC[3]=gips.str
+% quantitative analysis
+GOAL[1]=quarz/(quarz+calcit+gips)
+GOAL[2]=calcit/(quarz+calcit+gips)
+GOAL[3]=gips/(quarz+calcit+gips)
+% output files
+OUTPUT=mortar.par
+LIST=mortar.lst
+DIAGRAMM=mortar.dia
+% angle correction parameters
+PARAM[1]=EPS1=0_-0.0001^0.0001
+PARAM[2]=EPS2=0
+% protocol
+PROTOKOLL=Y

@@ -1,0 +1,7 @@
+PHASE=Zincite SpacegroupNo=186 //
+Group=Oxides Formula=Zn_O ICDD=361451 Reference=65120 //
+PARAM=A=0.32501_0.322^0.328 PARAM=C=0.52071_0.515^0.526 //
+PARAM=B1=0_0^0.01 GOAL=GrainSize(1,0,0) RP=3 //
+GEWICHT=SPHAR0 GOAL:Zincite=GEWICHT*ifthenelse(ifdef(d),exp(my*d*3/4),1)
+E=(ZN+2(1))  Wyckoff=b x=0 y=0 z=0.5 TDS=0.0045
+E=(O-2(1))  Wyckoff=b x=0 y=0 z=0.8801 TDS=0.0073

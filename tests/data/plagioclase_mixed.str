@@ -1,0 +1,8 @@
+// Plagioclase -- authored fixture for mixed occupancy + warning paths
+PHASE=Plagioclase SpacegroupNo=2 //
+PARAM=A=0.8144_0.80^0.82 PARAM=B=1.2787_1.27^1.29 PARAM=C=1.4203_1.41^1.43 //
+PARAM=ALPHA=93.5_93^94 PARAM=BETA=116.3_116^117 PARAM=GAMMA=90.3_90^91 //
+PARAM=B1=0_0 PARAM=k2=0_0 //
+GEWICHT=SPHAR2 GOAL:Plagioclase=GEWICHT
+E=(SI+4(1-p),AL+3(p)) PARAM=p=0.25_0^1 Wyckoff=i x=0.009 y=0.166 z=0.208 TDS=ANISO
+E=NA+1 Wyckoff=i x=0.268 y=0.989 z=0.146 TDS=0.03

@@ -1,0 +1,8 @@
+PHASE=Quartz SpacegroupNo=154 //
+Group=Oxides Formula=Si_O2 ICDD=331161 Reference=34636 //
+PARAM=A=0.4913_0.49^0.4935 PARAM=C=0.5404_0.538^0.545 //
+//
+RP=4 PARAM=B1=0_0^0.01 PARAM=k2=0_0^0.00001 GOAL=GrainSize(1,0,0) GOAL=sqrt(k2) //
+GEWICHT=SPHAR4 GOAL:Quartz=GEWICHT*ifthenelse(ifdef(d),exp(my*d*3/4),1)
+E=(SI+4(1))  Wyckoff=a x=0.47 y=0 z=0 TDS=0.0056
+E=(O-2(1))  Wyckoff=c x=0.415 y=0.268 z=0.786 TDS=0.0096

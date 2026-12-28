@@ -1,0 +1,18 @@
+% ITMAX=1
+RU=4
+d=1
+VERZERR=x3co10det02.geq
+VAL[1]=olivinequartz.val
+STRUC[1]=forsterite.str
+STRUC[2]=quartz.str
+denom=forsterite+quartz
+GOAL[1]=forsterite/denom
+GOAL[2]=quartz/denom
+OUTPUT=olivinequartz
+PARAM[1]=EPS1=0_-0.002^0.002
+PARAM[2]=EPS2=0_-0.0025^0.002
+pi=2*acos(0)
+POL=sqr(cos(26.6*pi/180))
+PROTOKOLL=Y
+DIAGRAMM=olivinequartz.dia
+LIST=olivinequartz.lst

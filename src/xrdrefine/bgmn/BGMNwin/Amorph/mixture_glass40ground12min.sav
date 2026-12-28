@@ -1,0 +1,36 @@
+% geometrical profile of the diffractometer URD6
+VERZERR=urdco15ph.geq
+% (40% glass, 30% quartz, 10% adularia, 10% albite, 10% calcite)x90%+10% Zincite as internal standard
+% measured data
+VAL[1]=mixture_glass40ground12min.val
+% names of output files
+OUTPUT=mixture_glass40ground12min.par
+DIAGRAMM=mixture_glass40ground12min.dia
+LIST=mixture_glass40ground12min.lst
+% estimated particle diameter for correction of microabsorption, global value, in micron
+d=1
+% list of structures present in the mixture
+STRUC[1]=adularia.str
+STRUC[2]=calcite.str
+STRUC[3]=plagioclase_albite.str
+STRUC[4]=quartz.str
+STRUC[5]=zincite.str
+% Quant. analysis with internal standard (10% Zincite), calculation of the absolute concentration of the crystalline phases
+gAdularia=Adularia*0.1/(Zincite*0.9)
+gCalcite=Calcite*0.1/(Zincite*0.9)
+gPlagioclaseAlbite=PlagioclaseAlbite*0.1/(Zincite*0.9)
+gQuartz=Quartz*0.1/(Zincite*0.9)
+% calculation of the amorphous content
+gAmorph=1-gAdularia-gCalcite-gPlagioclaseAlbite-gQuartz
+GOAL[1]=gAdularia
+GOAL[2]=gCalcite
+GOAL[3]=gPlagioclaseAlbite
+GOAL[4]=gQuartz
+GOAL[5]=gAmorph
+% zero point and sample displacement correction
+PARAM[1]=EPS1=0_-0.005^0.005
+PARAM[2]=EPS2=0_-0.02^0.02
+% polarisation factor of the seondary beam graphite monochromator, angle for Co-radiation
+pi=2*acos(0)
+POL=sqr(cos(31.1*pi/180))
+PROTOKOLL=Y

@@ -1,0 +1,34 @@
+# Reference clones studied for design only — never committed, never shipped.
+/_reference/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Refinement outputs produced by examples/tests
+out/
+*.png
+!docs/**/*.png
+!examples/**/*.png

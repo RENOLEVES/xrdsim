@@ -1,0 +1,14 @@
+PHASE=Adularia SpacegroupNo=12 HermannMauguin=C12/m1 //
+Group=Silicate Formula=K_Al_Si3_O8 ICDD=711543 Reference=10273 //
+PARAM=A=0.8545_0.8502^0.8588 PARAM=B=1.2967_1.2902^1.3032 PARAM=C=0.7201_0.7165^0.7237 //
+PARAM=BETA=116_115.5^116.5 //
+PARAM=B1=0_0^0.005 GOAL=GrainSize(1,0,0) RP=3 //
+GEWICHT=SPHAR4 GOAL:Adularia=GEWICHT*ifthenelse(ifdef(d),exp(my*d*3/4),1)
+E=(O-1(1))  Wyckoff=g x=0 y=0.8553 z=0 TDS=0.01
+E=(O-1(1))  Wyckoff=i x=0.3661 y=0 z=0.7152 TDS=0.01
+E=(O-1(1))  Wyckoff=j x=0.8262 y=0.1449 z=0.228 TDS=0.009
+E=(O-1(1))  Wyckoff=j x=0.0339 y=0.3117 z=0.2585 TDS=0.009
+E=(O-1(1))  Wyckoff=j x=0.1821 y=0.1257 z=0.407 TDS=0.009
+E=(AL+3(0.4),SI+4(0.6))  Wyckoff=j x=0.0093 y=0.1842 z=0.2243 TDS=0.0088
+E=(AL+3(0.11),SI+4(0.89))  Wyckoff=j x=0.7078 y=0.1176 z=0.3445 TDS=0.0073
+E=(K+1(1))  Wyckoff=i x=0.7166 y=0 z=0.8628 TDS=0.012

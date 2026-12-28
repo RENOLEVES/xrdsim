@@ -1,0 +1,8 @@
+PHASE=virgilite SpacegroupNo=180 //
+PARAM=A=0.5156_0.51^0.52 PARAM=C=0.54134_0.536^0.546 //
+PARAM=GEWICHT=0_0 PARAM=X=1.5_0^3 //
+RP=4 B1=ANISO PARAM=k1=0_0^1 PARAM=k2=0_0 //
+GOAL=GrainSize(1,0,0) GOAL=GrainSize(0,0,1)
+E=LI+1(X/3) Wyckoff=a PARAM=TDS=0_0
+E=(AL+3(X/3),SI+4((3-X)/3)) Wyckoff=c TDS=ANISO
+E=O-2 Wyckoff=j PARAM=x=0.2055_0.1^0.3 TDS=ANISO

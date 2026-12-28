@@ -1,0 +1,17 @@
+name: panalytical_empyrean_pixcel
+profile_mode: fpa
+source:
+  anode: Cu
+  include_kbeta: false
+  monochromator_two_theta_deg: null
+geometry:
+  kind: bragg_brentano
+  goniometer_radius_mm: 240.0
+  divergence_slit_deg: 0.5
+  soller_primary_deg: 2.3
+  soller_secondary_deg: 2.3
+  sample_length_mm: 10.0
+detector:
+  kind: psd_1d                   # PIXcel detector
+  receiving_slit_deg: 0.05       # effective per-peak equatorial broadening
+  psd_window_deg: 3.35           # total opening (metadata; not a broadening)

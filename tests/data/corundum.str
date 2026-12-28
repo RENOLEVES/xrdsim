@@ -1,0 +1,7 @@
+// Corundum alpha-Al2O3 -- authored fixture exercising UNIT=ANGSTROEM
+PHASE=Corundum Formula=Al2O3 SpacegroupNo=167 HermannMauguin=R-3c:H UNIT=ANGSTROEM //
+PARAM=A=4.7592_4.74^4.78 PARAM=C=12.9918_12.95^13.03 //
+PARAM=B1=0_0 PARAM=k1=0_0^1 PARAM=k2=0_0 //
+PARAM=GEWICHT=0_0 GOAL:Corundum=GEWICHT
+E=AL+3 Wyckoff=c x=0 y=0 PARAM=z=0.35228_0.34^0.36 TDS=0.3
+E=O-2 Wyckoff=e PARAM=x=0.30628_0.29^0.32 y=0 z=0.25 TDS=0.3

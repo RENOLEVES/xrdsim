@@ -1,0 +1,70 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "xrdrefine"
+version = "0.0.0"
+description = "Fundamental-parameters Rietveld refinement of powder X-ray diffraction, with BGMN .str support"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [{ name = "The xrdrefine authors" }]
+keywords = ["XRD", "Rietveld", "powder diffraction", "fundamental parameters", "BGMN", "crystallography"]
+classifiers = [
+    "Development Status :: 2 - Pre-Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Chemistry",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    # gemmi: CIF parsing and space-group / symmetry operations.
+    "gemmi>=0.6.6",
+    "matplotlib>=3.7",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+# JAX is an OPTIONAL derivative backend only, never a hard dependency (spec rule 4).
+jax = ["jax>=0.4"]
+dev = [
+    "pytest>=8",
+    "pytest-cov>=5",
+    "ruff>=0.6",
+]
+
+[project.scripts]
+xrdrefine = "xrdrefine.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/your-org/xrdrefine"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/xrdrefine"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = [
+    "slow: long-running validation tests (deselect with '-m \"not slow\"')",
+    "validation: real-data acceptance checks (spec 1.9)",
+]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+# _reference holds the gitignored rietx clone; never lint or ship it.
+extend-exclude = ["_reference"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "W"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["xrdrefine"]

@@ -1,0 +1,17 @@
+name: bruker_d8_lynxeye
+profile_mode: fpa
+source:
+  anode: Cu                      # Cu Kalpha1/Kalpha2 (Hoelzer emission)
+  include_kbeta: false
+  monochromator_two_theta_deg: null
+geometry:
+  kind: bragg_brentano
+  goniometer_radius_mm: 280.0
+  divergence_slit_deg: 0.5
+  soller_primary_deg: 2.5
+  soller_secondary_deg: 2.5
+  sample_length_mm: 15.0
+detector:
+  kind: psd_1d                   # LYNXEYE position-sensitive detector
+  receiving_slit_deg: 0.05       # effective per-peak equatorial broadening
+  psd_window_deg: 2.9            # total opening (metadata; not a broadening)

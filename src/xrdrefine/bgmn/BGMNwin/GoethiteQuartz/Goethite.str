@@ -1,0 +1,9 @@
+PHASE=Goethite SpacegroupNo=62 HermannMauguin=P2_1/n2_1/m2_1/a //
+Group=Oxides Formula=Fe_O_OH ICDD=290713 Reference=71810 //
+PARAM=A=0.996_0.99^1 PARAM=B=0.3023_0.298^0.307 PARAM=C=0.4605_0.455^0.465 //
+//
+RP=4 PARAM=B1=0_0^0.02 PARAM=k1=0_0^1 PARAM=k2=0_0^0.0001 GOAL=GrainSize(1,0,0) GOAL=sqrt(k2) //
+GEWICHT=SPHAR4 GOAL:Goethite=GEWICHT*ifthenelse(ifdef(d),exp(my*d*3/4),1)
+E=(FE+3(1))  Wyckoff=c x=0.3539 y=0 z=0.4523 TDS=0.01
+E=(O-1(1))  Wyckoff=c x=0.6996 y=0 z=0.792 TDS=0.01
+E=(O-1(1))  Wyckoff=c x=0.5531 y=0 z=0.296 TDS=0.01

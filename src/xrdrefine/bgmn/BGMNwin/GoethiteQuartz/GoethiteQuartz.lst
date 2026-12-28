@@ -1,0 +1,57 @@
+Rietveld refinement to file(s) GoethiteQuartz.val
+BGMN version 4.2.22, 2501 measured points, 55 peaks, 53 parameters
+Tubetails were corrected within GEOMET
+Start: Tue Dec 22 14:29:35 2026; End: Tue Dec 22 14:29:37 2026
+23 iteration steps
+
+Rp=3.84%  Rpb=8.16%  R=3.02%  Rwp=5.08% Rexp=3.90%
+Durbin-Watson d=1.21
+1-rho=0.501%
+
+Global parameters and GOALs
+****************************
+Goethite/denom=0.4965+-0.0018
+Quartz/denom=0.5035+-0.0018
+EPS1=-0.00029+-0.00059
+EPS2=-0.00010+-0.00056
+
+Local parameters and GOALs for phase Goethite
+******************************************************
+SpacegroupNo=62
+HermannMauguin=P2_1/n2_1/m2_1/a
+XrayDensity=4.202
+Rphase=5.05%
+UNIT=NM
+A=0.99637+-0.00019
+B=0.301950+-0.000057
+C=0.461491+-0.000091
+B1=0.01117+-0.00019
+k1=0
+k2=0.00001299+-0.00000059
+GrainSize(1,0,0)=37.99+-0.64
+sqrt(k2)=0.003604+-0.000082
+GEWICHT=SPHAR4, MeanValue(GEWICHT)=0.0148831
+Atomic positions for phase Goethite
+---------------------------------------------
+  4     0.3539  0.2500  0.4523     E=(FE+3(1.0000))
+  4     0.6996  0.2500  0.7920     E=(O-1(1.0000))
+  4     0.5531  0.2500  0.2960     E=(O-1(1.0000))
+
+Local parameters and GOALs for phase Quartz
+******************************************************
+SpacegroupNo=154
+HermannMauguin=P3_221
+XrayDensity=2.647
+Rphase=3.25%
+UNIT=NM
+A=0.491422+-0.000092
+C=0.540628+-0.000098
+B1=0.000777+-0.000040
+k2=0.000000013+-0.000000012
+GrainSize(1,0,0)=546+-28
+sqrt(k2)=0.000114+-0.000053
+GEWICHT=SPHAR4, MeanValue(GEWICHT)=0.0153259
+Atomic positions for phase Quartz
+---------------------------------------------
+  3     0.4700  0.0000  0.6667     E=(SI+4(1.0000))
+  6     0.4150  0.2680  0.7860     E=(O-2(1.0000))

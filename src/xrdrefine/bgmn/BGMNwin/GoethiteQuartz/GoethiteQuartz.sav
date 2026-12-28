@@ -1,0 +1,28 @@
+% device file containing the geometric profile
+VERZERR=urdco15ph.geq
+% estimated particle size for microabsorption correction
+d=6
+% polarisation factor of the graphite monochromator, angle 31.0 deg for Co radiation
+pi=2*acos(0)
+POL=sqr(cos(31.0*pi/180))
+% measuring data
+VAL[1]=GoethiteQuartz.val
+% structures
+STRUC[1]=Goethite.str
+STRUC[2]=Quartz.str
+% denom is an arbitrary chosen helper variable
+denom=Goethite+Quartz
+% calculation rules for phase quantification, simply relating the phases
+GOAL[1]=Goethite/denom
+GOAL[2]=Quartz/denom
+% peak list
+OUTPUT=GoethiteQuartz.par
+% diagram output file
+DIAGRAMM=GoethiteQuartz.dia
+% result file
+LIST=GoethiteQuartz.lst
+% refining the zero point deviation
+PARAM[1]=EPS1=0_-0.0003^0.0003
+% refining the sample displacement correction
+PARAM[2]=EPS2=0
+PROTOKOLL=Y

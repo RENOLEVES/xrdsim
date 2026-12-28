@@ -1,0 +1,37 @@
+% simulated geometric profiles for device URD6 const. 15 mmm Dr. Kleeberg
+VERZERR=urdco15ph.ger
+% interpolated geometric profiles
+GEQ=urdco15ph.geq
+TubeTails=focphillff1.val
+R=220
+% Penetration depth estimated
+D=0.1
+HSlitR=220-101
+HSlitW=(2*101*15*sin(pi*zweiTheta/360))/(2*220+15*cos(pi*zweiTheta/360))
+VSlitR=220-70
+VSlitH=15
+MonR=220+59
+FocusH=12
+FocusW=0.04
+DetH=15
+DetW=0.25
+SamplD=25
+PColl=0.5/20
+zweiTheta[1]=4
+zweiTheta[2]=8
+zweiTheta[3]=13
+zweiTheta[4]=20
+zweiTheta[5]=30
+zweiTheta[6]=42
+zweiTheta[7]=56
+zweiTheta[8]=76
+zweiTheta[9]=90
+zweiTheta[10]=105
+zweiTheta[11]=120
+zweiTheta[12]=135
+zweiTheta[13]=150
+WMIN=4
+WMAX=150
+pi=2*acos(0)
+WSTEP=3*sin(pi*zweiTheta/180)
+GSUM=Y

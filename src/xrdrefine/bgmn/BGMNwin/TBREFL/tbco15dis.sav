@@ -1,0 +1,35 @@
+d=4
+% es wurde am URD6 const 15mm gemessen, theoretische Verzerrungsfkt.
+VERZERR=urdco15.geq
+WMIN=6
+% TB-Probe 
+pi=2*acos(0)
+POL=sqr(cos(31.0*pi/180))
+% Namen anpassen:
+VAL[1]=tbco15.val
+% Strukturanpassung
+GOAL[1]=quartz/(quartz+chloritfxbg+musc2m1+albite+micromax+rutile)=0.3157
+GOAL[2]=chloritfxbg/(quartz+chloritfxbg+musc2m1+albite+micromax+rutile)=0.1841
+GOAL[3]=musc2m1/(quartz+chloritfxbg+musc2m1+albite+micromax+rutile)=0.4091
+GOAL[4]=albite/(quartz+chloritfxbg+musc2m1+albite+micromax+rutile)=0.0716
+GOAL[5]=micromax/(quartz+chloritfxbg+musc2m1+albite+micromax+rutile)=0.0120
+GOAL[6]=rutile/(quartz+chloritfxbg+musc2m1+albite+micromax+rutile)=0.00740
+STRUC[1]=quartz.str
+STRUC[2]=chloritfxbg.str
+STRUC[3]=musc2m1.str
+STRUC[4]=albite.str
+STRUC[5]=microclinemax.str
+STRUC[6]=rutile.str
+% Namen anpassen:
+OUTPUT=tbco15dis.par
+% Namen anpassen:
+LIST=tbco15dis.lst
+DIAGRAMM=tbco15dis.dia
+PARAM[1]=EPS1=-1.83011682580902E-003^0.0002
+PARAM[2]=EPS2=1.42157883558572E-003
+PROTOKOLL=Y
+ERRORBARS=N
+ERRORLINE=Y
+EPS1==-1.8301168258090230E-003
+EPS2==1.4215788355857180E-003
+DIAGRAMM=tbco15dis.dia
